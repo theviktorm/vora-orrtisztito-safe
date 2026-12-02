@@ -12,6 +12,8 @@ Open `index.html` from the repo (or download the ZIP and open it in a browser).
 
 To host it as a live page, turn on GitHub Pages: Settings → Pages → Deploy from branch → `main` / root. The URL will be https://theviktorm.github.io/vora-orrtisztito-safe/
 
+The ear page is https://github.com/theviktorm/vora-fulzsir-safe
+
 ## Checkout
 
 The sheet does not take an order. **Tovább a kosárba** opens the real VORA cart:
